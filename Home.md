@@ -1,4 +1,4 @@
-IO::All - IO::All to Larry Wall!
+### IO::All to Larry Wall!
 
 IO::All combines all of the best Perl IO modules into a single nifty object oriented interface to greatly simplify your everyday Perl IO idioms. It exports a single function called io, which returns a new IO::All object. And that object can do it all!
 
@@ -8,24 +8,27 @@ IO::All is pluggable, and modules like IO::All::LWP and IO::All::Mailto add even
 
 The distinguishing magic of IO::All is that it will automatically open (and close) files, directories, sockets and other IO things for you. You never need to specify the mode (<, >>, etc), since it is determined by the usage context. That means you can replace this:
 
-open STUFF, '<', './mystuff'
-  or die "Can't open './mystuff' for input:\n$!";
-local $/;
-my $stuff = <STUFF>;
-close STUFF;
+    open STUFF, '<', './mystuff'
+      or die "Can't open './mystuff' for input:\n$!";
+    local $/;
+    my $stuff = <STUFF>;
+    close STUFF;
+
 with this:
 
-my $stuff < io './mystuff';
+    my $stuff < io './mystuff';
+
 And that is a good thing!
 
-USAGE
+### USAGE
 
 Normally just say:
 
-use IO::All;
+    use IO::All;
+
 and IO::All will export a single function called io, which constructs all IO objects.
 
-Note on io
+#### Note on io
 
 The io function is a magic constructor. It is easy to use and will usually do the right thing, but can also blow up easily.
 
@@ -33,6 +36,7 @@ It takes a single optional argument and determines what type of IO::All subclass
 
 In other words, these 2 statements are usually the same:
 
-$content = io('file.txt')->all;
-$content = io->file('file.txt')->all;
+    $content = io('file.txt')->all;
+    $content = io->file('file.txt')->all;
+
 Use the first form when you are demonstrating your Perl virtues of laziness and impatience, and use the second form when your job is on the line.
