@@ -1,5 +1,3 @@
-SYNOPSIS
-
 First, some safe examples:
 
     use IO::All;
