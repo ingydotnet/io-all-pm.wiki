@@ -2,7 +2,7 @@ SYNOPSIS
 
 First, some safe examples:
 
-use IO::All;
+`use IO::All;
  
 # Some of the many ways to read a whole file into a scalar
 $contents = io->file('file.txt')->slurp;    # Read an entire file
@@ -139,4 +139,4 @@ io("myfile") > io->("ftp://store.org");     # Upload a file using ftp
 $html < io->http("www.google.com");         # Grab a web page
 io('mailto:worst@enemy.net')->print($spam); # Email a "friend"
  
-# This is just the beginning, read on...
+# This is just the beginning, read on...`
