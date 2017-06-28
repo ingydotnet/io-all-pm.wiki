@@ -1,8 +1,4 @@
-NAME
-
 IO::All - IO::All to Larry Wall!
-
-DESCRIPTION
 
 IO::All combines all of the best Perl IO modules into a single nifty object oriented interface to greatly simplify your everyday Perl IO idioms. It exports a single function called io, which returns a new IO::All object. And that object can do it all!
 
